@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta property="og:title" content="Casino Night, Saturday, February 27, 2027"><meta property="og:image" content="https://westillsmc.github.io/smc-social-media-drop/casino-night/poster.jpg"><meta name="robots" content="noindex,nofollow"><title>Casino Night | Saturday, February 27, 2027</title>
+<style>
+html,body{margin:0;height:100%;background:#120F0F;color:#F3EADB;font-family:Futura,"Century Gothic","Avenir Next",sans-serif}
+body{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:16px;box-sizing:border-box;min-height:100dvh;height:auto}
+video{display:block;max-width:100%;height:auto;max-height:calc(100dvh - 100px);aspect-ratio:4/5;background:#A8161F}
+button{font:inherit;font-weight:700;font-size:17px;min-height:48px;padding:0 28px;color:#F3EADB;background:#A8161F;border:0;cursor:pointer}
+button:focus-visible{outline:3px solid #F3EADB;outline-offset:3px}
+</style></head><body>
+<video id="v" src="casino-night.mp4" poster="poster.jpg" autoplay muted loop playsinline aria-label="Save the date: Sun Motor Cars Casino Night, Saturday, February 27, 2027, 7 pm to 11 pm, Hilton Harrisburg, One North Second Street. Employees and a plus one. All guests must be 18 or older."></video>
+<button id="b" type="button">Turn sound on</button>
+<script>
+const v=document.getElementById('v'),b=document.getElementById('b');
+b.addEventListener('click',()=>{if(v.muted){v.muted=false;v.currentTime=0;v.play()}else v.muted=true;b.textContent=v.muted?'Turn sound on':'Turn sound off'});
+</script></body></html>

@@ -4,12 +4,14 @@
 <style>
 html,body{margin:0;height:100%;background:#120F0F;color:#F3EADB;font-family:Futura,"Century Gothic","Avenir Next",sans-serif}
 body{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;padding:16px;box-sizing:border-box;min-height:100dvh;height:auto}
-video{display:block;max-width:100%;height:auto;max-height:calc(100dvh - 100px);aspect-ratio:4/5;background:#A8161F}
+video{display:block;max-width:100%;height:auto;max-height:calc(100dvh - 130px);aspect-ratio:4/5;background:#A8161F}
 button{font:inherit;font-weight:700;font-size:17px;min-height:48px;padding:0 28px;color:#F3EADB;background:#A8161F;border:0;cursor:pointer}
 button:focus-visible{outline:3px solid #F3EADB;outline-offset:3px}
+small{font-size:11px;opacity:.6;text-align:center}small a{color:inherit}
 </style></head><body>
 <video id="v" src="casino-night-song.mp4" poster="poster-song.jpg" autoplay muted loop playsinline aria-label="Save the date: Sun Motor Cars Casino Night, Saturday, February 27, 2027, 7 pm to 11 pm, Hilton Harrisburg, One North Second Street. Employees and a plus one. All guests must be 18 or older."></video>
 <button id="b" type="button">Turn sound on</button>
+<small>Some sound effects: Oculus Audio Pack by Meta, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, edited</small>
 <script>
 const v=document.getElementById('v'),b=document.getElementById('b');
 b.addEventListener('click',()=>{if(v.muted){v.muted=false;v.currentTime=0;v.play()}else v.muted=true;b.textContent=v.muted?'Turn sound on':'Turn sound off'});
